@@ -201,7 +201,6 @@ Built as an optional, high-performance extension package for entities requiring 
 ### Combat Updates <a name="combat-updates-patch-2-2-0"></a>
 
 - **Modular Trigger Decoupling (WeaponizedModule):** Decoupled weapon progression simulation from explicit execution calls by allowing `shouldTryExecute` to be passed as `false` during `FixedUpdate`. Developers can now manually poll and trigger `TryExecute()` on demand. This enables complex, state-driven combat systems (such as Character State Machines) to easily request a weapon activation from their own logic layers, keeping modules separate and preventing duplicate fixed update triggers while ensuring background weapon logic ticks uninterrupted.
-Use code with caution.
 
 ---
 ## Patch 2.1.0
